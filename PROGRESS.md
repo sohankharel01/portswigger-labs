@@ -7,9 +7,9 @@ This file tracks my practical progress through PortSwigger Web Security Academy.
 | Metric | Count |
 |---|---:|
 | Topic categories | 32 |
-| Labs attempted | 0 |
+| Labs attempted | 1 |
 | Labs in progress | 0 |
-| Labs completed | 0 |
+| Labs completed | 1 |
 
 ## Topic Progress
 
@@ -32,7 +32,7 @@ This file tracks my practical progress through PortSwigger Web Security Academy.
 | 15 | WebSockets | 0 | 0 | Not Started |
 | 16 | Web Cache Poisoning | 0 | 0 | Not Started |
 | 17 | Insecure Deserialization | 0 | 0 | Not Started |
-| 18 | Information Disclosure | 0 | 0 | Not Started |
+| 18 | Information Disclosure | 1 | 1 | In Progress |
 | 19 | Business Logic | 0 | 0 | Not Started |
 | 20 | HTTP Host Header Attacks | 0 | 0 | Not Started |
 | 21 | OAuth Authentication | 0 | 0 | Not Started |
@@ -53,13 +53,6 @@ This file tracks my practical progress through PortSwigger Web Security Academy.
 - **Not Started:** Lab has not been attempted.
 - **In Progress:** Currently working on the lab.
 - **Completed:** Successfully solved and documented the lab.
-
-## Update Policy
-
-- Update this tracker after every lab.
-- Count a lab as completed only after successfully solving it.
-- Link completed lab reports to their respective topic folders.
-- Keep testing notes and evidence organized.
 
 ---
 
