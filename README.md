@@ -81,9 +81,9 @@ My progress is updated as I complete and document individual labs.
 | Metric | Current Progress |
 |---|---:|
 | Topic categories organized | 32 |
-| Labs documented | 0 |
+| Labs documented | 1 |
 | Labs in progress | 0 |
-| Labs completed | 0 |
+| Labs completed | 1 |
 
 Only verified lab work will be counted as completed.
 
