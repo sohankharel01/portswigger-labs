@@ -1,4 +1,4 @@
-# PortSwigger Web Security Academy
+
 
 <p align="center">
   <strong>SOHANSEC | WEB APPLICATION SECURITY RESEARCH</strong>
