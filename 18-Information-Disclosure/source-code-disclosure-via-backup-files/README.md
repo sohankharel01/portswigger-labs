@@ -3,7 +3,7 @@
 ## Lab Information
 
 - **Lab Name:** Source Code Disclosure via Backup Files
-- **PortSwigger URL:** https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-in-source-code
+- **PortSwigger URL:**https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-via-backup-files
 - **Category:** Information Disclosure
 - **Difficulty:** Apprentice
 - **Status:** Completed
